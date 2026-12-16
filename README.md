@@ -14,15 +14,6 @@ A C99 console simulator for the *Computer Architecture* course project. It integ
 ## How it works
 The simulator follows the Von Neumann model: program and data share one RAM, and the CPU repeats a Fetch, Decode, Execute cycle until `HALT` or an error.
 
-### Instruction cycle
-![Instruction cycle](docs/diagram1_instruction_cycle.png)
-
-### Cache read (direct-mapped, 8 lines x 4 words)
-![Cache memory read](docs/diagram2_memory_read.png)
-
-### DMA transfer and interrupt
-![DMA transfer](docs/diagram3_dma_transfer.png)
-
 ## Build and run
 ```bash
 gcc -std=c99 -Wall -Wextra -o simulator 360Project.c
