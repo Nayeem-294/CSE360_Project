@@ -11,6 +11,18 @@ A C99 console simulator for the *Computer Architecture* course project. It integ
 - **Performance report**: instructions, cycles, CPI, cache hit ratio, AMAT, DMA words, interrupts
 - Simplified cycle costs (illustrative, not real hardware)
 
+## How it works
+The simulator follows the Von Neumann model: program and data share one RAM, and the CPU repeats a Fetch, Decode, Execute cycle until `HALT` or an error.
+
+### Instruction cycle
+![Instruction cycle](docs/diagram1_instruction_cycle.png)
+
+### Cache read (direct-mapped, 8 lines x 4 words)
+![Cache memory read](docs/diagram2_memory_read.png)
+
+### DMA transfer and interrupt
+![DMA transfer](docs/diagram3_dma_transfer.png)
+
 ## Build and run
 ```bash
 gcc -std=c99 -Wall -Wextra -o simulator 360Project.c
@@ -48,3 +60,9 @@ Single core, no pipeline, no virtual memory, simplified timing, tiny memory size
 
 ## Course
 Computer Architecture, final project.
+
+## Author
+- Name: Nayeem Ahmed
+- Student ID: 2024-1-60-294
+- Course: Computer Architecture (CSE360)
+- Instructor: Md Masud Rana
