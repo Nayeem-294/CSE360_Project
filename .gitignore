@@ -1,0 +1,11 @@
+*.exe
+*.o
+*.out
+sim
+simulator
+*.cbp
+*.layout
+*.depend
+bin/
+obj/
+computer_disk.txt
