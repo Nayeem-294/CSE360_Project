@@ -52,8 +52,13 @@ Single core, no pipeline, no virtual memory, simplified timing, tiny memory size
 ## Course
 Computer Architecture, final project.
 
-## Author
-- Name: Nayeem Ahmed
-- Student ID: 2024-1-60-294
-- Course: Computer Architecture (CSE360)
+## Authors (Group 09, Section 04)
+| Student ID | Name |
+|---|---|
+| 2024-1-60-294 | Nayeem Ahmed |
+| 2023-3-60-576 | Ahmed Khan |
+| 2023-3-60-238 | Omar Mostofa |
+| 2023-3-60-614 | Al Muktadir Leon |
+
+- Course: Computer Architecture (CSE360), East West University
 - Instructor: Md Masud Rana
